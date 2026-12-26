@@ -1,8 +1,6 @@
 import week1
 import unittest
 
-import unittest
-
 
 # Add your own test cases to the appropriate classes to test edge cases
 
@@ -24,8 +22,8 @@ class SentencePalindrome(unittest.TestCase):
     def test_sentence_palindrome2(self):
         self.assertTrue(week1.sentence_palindrome('Was it a car or a cat I saw?'))
 
-def test_false(self):
-    self.assertFalse(week1.sentence_palindrome('hello world'))
+    def test_false(self):
+        self.assertFalse(week1.sentence_palindrome('hello world'))
 
 class DyslexicPalindrome(unittest.TestCase):
     def test_dyslexic_palindrome(self):
